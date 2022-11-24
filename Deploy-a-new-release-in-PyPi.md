@@ -16,7 +16,7 @@ Update the tools needed: setuptools and twine
 pip install setuptools --upgrade
 pip install twine --upgrade
 ```
-### 2. Edit files setup.py and bam/version.py
+### 2. Edit files setup.py and bambird/version.py
 
 * New version name
 * Update dependencies
@@ -24,10 +24,10 @@ pip install twine --upgrade
 
 ### 3. Remove old distributions and compile the packaging
 
-Go to directory where you package is (could be bam or something else like bam.git)
+Go to directory where you package is (could be bambird or something else like bambird.git)
 
 ```bash
-cd ~/bam/ 
+cd ~/bambird/ 
 python setup.py clean
 python setup.py sdist bdist_wheel
 ```
@@ -41,18 +41,19 @@ more info -> https://packaging.python.org/tutorials/packaging-projects/#generati
 ### 5. check if module can be installed in a virtual environment 
 
 The easiest option is to open a new notebook on a [Google Colab](https://colab.research.google.com) session.
-Then, install bam from the TestPyPi using this command
+Then, install bambird from the TestPyPi using this command
 Don't forget to add the argument --extra-index-url https://pypi.org/simple/ in order to be able to install the other packages that are required to run scikit-maad
+
 ```bash
-!pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ bam==<version>
+!pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ bambird==<version>
 ```
 or create a new virtual environment. For instance, with conda:
 
 ```bash
-conda create --name test_bam
-conda activate test_bam
+conda create --name test_bambird
+conda activate test_bambird
 conda install pip
-pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ bam==<version>
+pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ bambird==<version>
 conda list
 ```
 
@@ -65,7 +66,7 @@ You can delete the test environment when everything is correct with the command
 
 ```bash
 conda deactivate
-conda env remove -n test_bam
+conda env remove -n test_bambird
 ```
 
 ### 6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
