@@ -27,7 +27,6 @@ pip install twine --upgrade
 Go to directory where you package is (could be bambird or something else like bambird.git)
 
 ```bash
-cd ~/bambird/ 
 python setup.py clean
 python setup.py sdist bdist_wheel
 ```
